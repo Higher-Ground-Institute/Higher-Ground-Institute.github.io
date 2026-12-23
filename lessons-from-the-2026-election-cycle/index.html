@@ -24,7 +24,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Playfair+Display:wght@800&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#F9F9F9; --navy:#002D4C; --ink:#0C3249; --cyan:#4CCFD9;
@@ -143,10 +143,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .sources ul li::marker{color:var(--cyan)}
 
   /* closing CTA */
-  .cta{margin:26px 0 8px;background:var(--panel);border:1px solid var(--light);border-left:6px solid var(--cyan);border-radius:0 10px 10px 0;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
-  .cta .copy{max-width:520px}
-  .cta .k{margin:0 0 8px;font-size:12px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--navy)}
-  .cta p{margin:0;font-size:16.5px;line-height:1.5}
+  .cta{margin:30px 0 8px;background:#0E1621;border-radius:16px;padding:34px 36px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;color:#C9D3DE}
+  .cta .copy{max-width:500px}
+  .cta .k{margin:0 0 10px;font-family:"Playfair Display",Georgia,serif;font-size:30px;font-weight:800;line-height:1.1;color:#fff}
+  .cta .k span{color:#FF6B4F}
+  .cta p{margin:0;font-size:16.5px;line-height:1.55}
+  .cta a:not(.btn){color:#fff;border-bottom-color:#FF6B4F}
+  .cta a:not(.btn):hover{color:#FF6B4F;border-bottom-color:#FF6B4F}
+  .cta .btn{background:#FF6B4F;color:#fff}
+  .cta .btn:hover{background:#ff8670}
+  .cta .btn.ghost{background:transparent;color:#fff;border:2px solid #4A5A6E}
+  .cta .btn.ghost:hover{border-color:#fff;background:transparent}
   .cta .btns{display:flex;gap:10px;flex-wrap:wrap}
   .btn{display:inline-block;background:var(--navy);color:#fff;font-weight:900;font-size:15px;line-height:1.3;padding:13px 22px;border-radius:6px;border:0;text-align:center;transition:background .15s}
   .btn:hover{background:#0a5a86;color:#fff}
@@ -188,7 +195,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="eyebrow">2026 Election Debrief</p>
     <h1>3 Lessons from the 2026 Election <b>and What They Mean for 2027</b></h1>
     <p class="dek">Three of our biggest takeaways from 150 Election Tech Survey responses, 40 post-election exit interviews, a year of AI Open Mics, 30+ portfolio company impact stories, and more.</p>
-    <p class="meta">Higher Ground Institute &nbsp;&#183;&nbsp; December 2026</p>
+    <p class="meta">Higher Ground</p>
   </div>
 </header>
 
@@ -196,7 +203,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="wrap">
 
 <div class="col">
-<p class="lede">In the weeks leading up to and following the blue wave on Election Day, we worked closely with our network of campaign staff, party leaders, portfolio companies and AI practitioners to understand what worked best in 2026 and where campaign tech stacks are still falling short.</p>
+<p>In the weeks leading up to and following the blue wave on Election Day, we worked closely with our network of campaign staff, party leaders, portfolio companies and AI practitioners to understand what worked best in 2026 and where campaign tech stacks are still falling short.</p>
 <p>This piece shares lessons directly from the people who did the work, in their own words: the organizers, managers and decision-makers who ran this year's campaigns and advocacy programs every single day.</p>
 <p>Here’s a snapshot of how our community is using AI, how they reached voters in 2026, and the biggest gaps we’re keeping our eyes on.</p>
 </div>
@@ -265,6 +272,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 -->
 
 <div class="col">
+<p>Some builders are putting guardrails in from the start. At our September AI Open Mic, Emily Wineland, a longtime fundraising consultant and co-founder of Higher Ground Labs portfolio company <a href="https://highergroundlabs.com/2026-election-portfolio-impact/#goodchange">GoodChange</a>, showed how its new AgentChange tool sorts a campaign's contacts, plans next moves and drafts fundraising emails, texts and call-time scripts, but never sends without a person's OK, flags possible compliance issues and keeps each campaign's data walled off.</p>
+</div>
+
+<figure class="clip">
+  <video controls preload="metadata" playsinline poster="clips/wineland-agentchange.jpg">
+    <source src="clips/wineland-agentchange.mp4" type="video/mp4">
+  </video>
+  <figcaption><b>Emily Wineland</b>, co-founder of GoodChange, on building AgentChange so campaigns stay in control. AI Open Mic, September 29, 2026.</figcaption>
+</figure>
+
+<div class="col">
 
 <p>Most senior leaders we interviewed across campaigns and organizations were open to AI but wary of it, with several naming the security of the voter file as a leading concern. The guidance available to them was fractured: rules, tools and training came from party committees, vendors, coalitions and peers, each on its own timeline. As one local leader put it, "We didn't have a campaign CTO to check with."</p>
 
@@ -278,18 +296,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="col">
 <p>Where help did arrive in time, it made a difference. One state party executive director told us, "I feel prepared from the training that I've gotten from Higher Ground and from the DNC and Arena." And across our 10 Fall AI Training Series sessions, 79% of participants we tracked left more confident using AI.</p>
+<p>Some leaders are already planning for it. At our December AI Open Mic, Josh Hendler, former DNC CTO and longtime political tech champion, laid out what an AI-native 2028 campaign should do from day one.</p>
 </div>
+
+<figure class="clip">
+  <video controls preload="metadata" playsinline poster="clips/hendler-hire-a-technical-team.jpg">
+    <source src="clips/hendler-hire-a-technical-team.mp4" type="video/mp4">
+  </video>
+  <figcaption><b>Josh Hendler</b>, former DNC CTO, on what an AI-native 2028 campaign should do from day one. AI Open Mic, December 15, 2026.</figcaption>
+</figure>
 
 <div class="next">
   <p class="k">What it means for 2027</p>
   <p>Campaigns need AI-native playbooks from day one, with practical rules already in place: which tools are approved, how data and security are handled, playbooks for a wide variety of AI use cases, and a structure of who reviews AI work before it goes out. In 2027 we aim to train 5,000 people by job and by state, in skills from communications and volunteer engagement to GOTV, and we'll keep building the <a href="https://aicampaignstack.org/">AI Campaign Stack</a>, a free hub of <a href="https://aicampaignstack.org/playbooks">playbooks</a>, <a href="https://aicampaignstack.org/tools">directories</a>, <a href="https://aicampaignstack.org/faq">guidelines</a> and <a href="https://aicampaignstack.org/resources">resources</a> that has reached about 3,700 practitioners in 49 states and DC since it launched in March and is updated every week.</p>
-  <p>Higher Ground Institute’s <a href="https://aicampaignstack.org/open-mic">monthly AI Open Mics</a> bring together AI experts and practitioners to answer questions like these and offer a space to demonstrate what's working, what's safe and what's new. This includes <a href="https://members.analystinstitute.org/event/artificial-intelligence-open-mic-december-2026/">our latest conversation</a> with Josh Hendler, former DNC CTO and longtime political tech champion, and Adam Connor on building the AI-native playbook for 2028, plus demos from a number of recent AI for Organizing Prize winners.</p>
-  <figure class="clip">
-    <video controls preload="metadata" playsinline poster="clips/hendler-hire-a-technical-team.jpg">
-      <source src="clips/hendler-hire-a-technical-team.mp4" type="video/mp4">
-    </video>
-    <figcaption><b>Josh Hendler</b>, former DNC CTO, on what an AI-native 2028 campaign should do from day one. AI Open Mic, December 15, 2026.</figcaption>
-  </figure>
+  <p>Higher Ground Institute’s <a href="https://aicampaignstack.org/open-mic">monthly AI Open Mics</a> bring together AI experts and practitioners to answer questions like these and offer a space to demonstrate what's working, what's safe and what's new. This includes <a href="https://members.analystinstitute.org/event/artificial-intelligence-open-mic-december-2026/">our latest conversation</a> with Josh Hendler and Adam Connor on building the AI-native playbook for 2028, plus demos from a number of recent AI for Organizing Prize winners.</p>
   <p>We’re also happy to announce that registration is officially open for our 2027 AI Open Mic series.</p>
   <a class="btn" href="https://us06web.zoom.us/webinar/register/WN_Ee6fJkhHSpqhYhKaKZjUlg#/registration" target="_blank" rel="noopener">Register for 2027 AI Open Mics</a>
 </div>
@@ -375,6 +395,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="next">
   <p class="k">What it means for 2027</p>
   <p>Getting closer to voters means trying new tactics before the stakes are real. In August, we partnered with Grassroots Analytics on Kenova 2028, a two-day simulation in which eight teams of practitioners ran the same candidate in a fictional congressional primary. The winning team's cost-of-living message anticipated the focus of the blue wave months later. In 2027, we'll host more simulations to test how campaigns can reach voters in a fast-changing landscape.</p>
+  <a class="btn" href="https://www.cooperativeimpactlab.org/contact-hgi" target="_blank" rel="noopener">Sign up for a simulation</a>
 </div>
 </section>
 
@@ -417,20 +438,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p>Other builders did the same. In one of our Claude Code workshops, a county party volunteer built a skill that tracks, every day, what AI says about his race on various chatbots. Higher Ground Labs is betting on the shift, too: through our <a href="https://highergroundlabs.com/agentic-ai-open-call/">2026 Agentic AI Open Call</a>, we invested in five companies building agentic AI tools that can act across systems rather than just answer questions.</p>
 
 <p>This includes <a href="https://highergroundlabs.com/2026-election-portfolio-impact/#locunity">Locunity</a>, which uses agentic AI to read the public record of local government, from eight-hour council meetings to thousand-page agenda packets, and turn it into real-time intelligence for campaigns and advocates. This month it launched <a href="https://www.locunity.com/sf/wrapped/2026">Wrapped for City Hall</a>, a year-in-review of San Francisco's Board of Supervisors drawn from more than 314 hours of public meetings.</p>
+</div>
 
+<div class="col">
+<p>Builders are also working to make sure what they make doesn't disappear after Election Day. <a href="https://higherground.institute/aiorganizingprize/">AI for Organizing Prize</a> winner Dionne Friends built Story Bank through her Movement Tech Studio, which builds tools like it once and shares them free across the movement.</p>
+</div>
+
+<figure class="clip">
+  <video controls preload="metadata" playsinline poster="clips/friends-story-bank.jpg">
+    <source src="clips/friends-story-bank.mp4" type="video/mp4">
+  </video>
+  <figcaption><b>Dionne Friends</b>, AI for Organizing Prize winner, on building movement tools once and sharing them widely. AI Open Mic, December 15, 2026.</figcaption>
+</figure>
+
+<div class="col">
 <p>One catch with using AI in this way is upkeep. As one survey respondent summed it up: AI "lets us punch above our weight… [but] this creates a lot of vibecoded slop that is useful but hard to maintain and troubleshoot." Another worried about "the security of vibe coded tools being overlooked as users are seduced by the ease of creating them." And at our June Open Mic, a panelist from <a href="https://highergroundlabs.com/companies/chorus/">Chorus</a> put it plainly: "the maintenance is a pain."</p>
 </div>
 
 <div class="next">
   <p class="k">What it means for 2027</p>
   <p>AI gives campaigns a real chance to connect the tools they already use, and the ones coming next, so they can see the whole voter and build on shared foundations instead of starting over each cycle. In practice, that could look like what Our Economy, Our Future built, at a larger scale: AI-written connectors that sync records across VAN, fundraising, texting and CRM tools, match them to the same person, and keep one up-to-date profile of each voter that carries over from one cycle to the next.</p>
-  <p>In 2027, we'll support that work with <a href="https://aicampaignstack.org/trainings">new AI trainings and events</a>, including Claude Code Study Halls, where dozens of practitioners have already learned to build their own tools, a new round of the <a href="https://higherground.institute/aiorganizingprize/">AI for Organizing Prize</a>, and a growing Progressive Tech Swap, so builders can share what they've made instead of rebuilding it. Prize winner Dionne Friends is already working this way: her Movement Tech Studio builds tools like Story Bank once and shares them free across the movement.</p>
-  <figure class="clip">
-    <video controls preload="metadata" playsinline poster="clips/friends-story-bank.jpg">
-      <source src="clips/friends-story-bank.mp4" type="video/mp4">
-    </video>
-    <figcaption><b>Dionne Friends</b>, AI for Organizing Prize winner, on building movement tools once and sharing them widely. AI Open Mic, December 15, 2026.</figcaption>
-  </figure>
+  <p>In 2027, we'll support that work with <a href="https://aicampaignstack.org/trainings">new AI trainings and events</a>, including Claude Code Study Halls, where dozens of practitioners have already learned to build their own tools, a new round of the <a href="https://higherground.institute/aiorganizingprize/">AI for Organizing Prize</a>, and a growing Progressive Tech Swap, so builders can share what they've made instead of rebuilding it.</p>
 </div>
 </section>
 
@@ -461,7 +489,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="cta">
   <div class="copy">
-    <p class="k">Stay in the loop</p>
+    <p class="k">Stay in the <span>loop</span></p>
     <p>Sign up for our mailing list, follow us on LinkedIn and keep an eye on upcoming Higher Ground Institute <a href="https://aicampaignstack.org/trainings">trainings and events</a>.</p>
   </div>
   <div class="btns">
